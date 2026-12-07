@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
-import profilePhoto from "@/assets/profile-photo.jpg";
+import profilePhoto from "@/assets/Profile-photo.png";
 // The name on the tab is in navigation.tsx
 const Home = () => {
   return (
