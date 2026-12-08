@@ -7,8 +7,10 @@ import Home from "./pages/Home";
 import Profile from "./pages/Profile";
 import Projects from "./pages/Projects";
 import Contact from "./pages/Contact";
-import Work from "./pages/Work"
+import Work from "./pages/Work";
 import NotFound from "./pages/NotFound";
+import SQA from "./pages/work_pages/SQA";
+import Burlington from "./pages/work_pages/Burlington";
 
 const queryClient = new QueryClient();
 
@@ -25,6 +27,8 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/work" element={<Work />} />
           <Route path="*" element={<NotFound />} />
+          <Route path="/SQA" element={<SQA />} />
+          <Route path="/Burlington" element={<Burlington />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

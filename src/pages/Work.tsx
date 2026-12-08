@@ -1,4 +1,6 @@
-import { FolderOpen, CalendarDays, IdCard } from "lucide-react";
+import { FolderOpen, CalendarDays, IdCard} from "lucide-react";
+import { Link } from "react-router-dom";
+
 import PageLayout from "@/components/PageLayout";
 import {
   Table,
@@ -15,12 +17,14 @@ const work = [
     title: "QA Engineer (SQaaS)",
     date: "February 2026 - Present",
     description: "Partnered with clients including Cinedigm and Arvest Bank, executing rigorous manual testing  across streaming devices, smart screens, core banking platforms, and client applications while working under embedded senior engineering leadership.",
+    page: "/SQA"
   },
   {
     name: "Burlington",
     title: "Lost and Found",
     date: "April 2021 - April 2022",
     description: " Monitored sales floor activity to proactively identify and deter theft, loss, and shrinkage, directly contributing to inventory asset protection and store profitability.",
+    page: "/Burlington"
   }
 ];
 
@@ -72,12 +76,18 @@ const Work = () => {
                   >
                     <TableCell className="font-mono font-medium">
                       <div className="flex items-center gap-2">
+                        <Link
+                        to={work.page}>
                         {work.name}
+                        </Link>
                       </div>
                     </TableCell>
                     <TableCell className="font-mono font-medium">
                       <div className="flex items-center gap-2">
+                        <Link
+                        to={work.page}>
                         {work.title}
+                        </Link>
                       </div>
                     </TableCell>
                     <TableCell className="text-muted-foreground">

@@ -36,7 +36,7 @@ const Home = () => {
               <span className="text-gradient">Ryan</span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground md:text-xl">
-              Computer Science graduate & Qualtiy Engineer
+              Computer Science Graduate & Qualtiy Engineer
             </p>
           </div>
 
