@@ -1,4 +1,4 @@
-import { GraduationCap, Calendar, Code2 } from "lucide-react";
+import { GraduationCap, Calendar } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import StarRating from "@/components/StarRating";
 import csulbLogo from "@/assets/csulb-logo.jpg";
@@ -25,7 +25,7 @@ const Profile = () => {
               Ryan Ottoniel Tomas
             </h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Passionate about building solutions through code
+              Passionate about building solutions through code and quality
             </p>
           </div>
 
@@ -64,7 +64,7 @@ const Profile = () => {
                     <Calendar className="h-4 w-4 text-muted-foreground" />
                     <span className="text-muted-foreground">
                       Graduated on:{" "}
-                      <span className="text-foreground font-medium">December 24, 2025</span>
+                      <span className="text-foreground font-medium">December 2025</span>
                     </span>
                   </div>
                 </div>

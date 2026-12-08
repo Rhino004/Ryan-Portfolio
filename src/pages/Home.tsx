@@ -36,7 +36,7 @@ const Home = () => {
               <span className="text-gradient">Ryan</span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground md:text-xl">
-              Computer Science Student & Aspiring Developer
+              Computer Science graduate & Qualtiy Engineer
             </p>
           </div>
 
@@ -55,11 +55,6 @@ const Home = () => {
               View My Projects
             </Link>
           </div>
-        </div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 opacity-0 animate-fade-in" style={{ animationDelay: "0.6s" }}>
-          <ChevronDown className="h-8 w-8 animate-bounce text-muted-foreground" />
         </div>
       </section>
     </PageLayout>

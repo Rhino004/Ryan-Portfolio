@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import { Home, User, FolderOpen, Mail } from "lucide-react";
+import { Home, User, FolderOpen, Mail, Briefcase } from "lucide-react";
 
 const Navigation = () => {
   const location = useLocation();
@@ -9,7 +9,7 @@ const Navigation = () => {
     { path: "/profile", label: "Profile", icon: User },
     { path: "/projects", label: "Projects", icon: FolderOpen },
     { path: "/contact", label: "Contact", icon: Mail },
-    { path: "/work", label: "Work", icon: Mail}
+    { path: "/work", label: "Work", icon: Briefcase }
   ];
 
   return (
