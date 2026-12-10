@@ -1,5 +1,5 @@
 import { FolderOpen, CalendarDays, IdCard} from "lucide-react";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 import PageLayout from "@/components/PageLayout";
 import {
@@ -29,6 +29,7 @@ const work = [
 ];
 
 const Work = () => {
+  const navigate = useNavigate();
   return (
     <PageLayout>
       <section className="min-h-[calc(100vh-4rem)] px-6 py-20">
@@ -72,22 +73,17 @@ const Work = () => {
                 {work.map((work, index) => (
                   <TableRow
                     key={work.name}
+                    onClick={() => navigate(work.page)}
                     className="border-border transition-colors hover:bg-secondary/50"
                   >
                     <TableCell className="font-mono font-medium">
                       <div className="flex items-center gap-2">
-                        <Link
-                        to={work.page}>
                         {work.name}
-                        </Link>
                       </div>
                     </TableCell>
                     <TableCell className="font-mono font-medium">
                       <div className="flex items-center gap-2">
-                        <Link
-                        to={work.page}>
                         {work.title}
-                        </Link>
                       </div>
                     </TableCell>
                     <TableCell className="text-muted-foreground">
