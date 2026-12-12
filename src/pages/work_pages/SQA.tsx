@@ -10,9 +10,19 @@ import {
 } from "@/components/ui/accordion";
 
 const company = [
-  { name: "Arvest Bank", description: "Test"},
-  { name: "Cinedigm", description: "Test" },
-  { name: "KBL", description: "Test" },
+  { name: "Arvest Bank", description: [
+    "Collaborate with QA leads and project teams to perform quality assurance testing for enterprise applications." ,
+    "Perform testing using IBM i Access (AS400), BrowserStack, and automation tools to validate application functionality across different platforms.",
+    "Worked with bank software and tools: BrowserStack, Collibra, Confluent Cloud, IBM AS400/CBS DB, and JIRA Agile Software."]
+  },
+  { name: "Cinedigm", description:[ 
+    "Led QA testing efforts for Cinedigm, testing multiple streaming applications to verify functionality and performance.", 
+    "Utilize mitmproxy and Wireshark to capture, inspect, and analyze network traffic and application communications."] 
+  },
+  { name: "KBL", description: [
+    "Led manuel testing for the KBL website.",
+    "Created automation for regression testing priotizing criticle test cases"
+  ] },
 ];
 
 const SQA = () => {
@@ -72,11 +82,13 @@ const SQA = () => {
                     {partner.name}
                   </AccordionTrigger>
                   <AccordionContent>
-                    <div className="space-y-2">
-                      <p className="text-muted-foreground">
-                        {partner.description}
-                      </p>
-                    </div>
+                    <ul className="list-disc pl-6 space-y-2">
+                    {partner.description.map((description, index) => (
+                      <li key={index} className="text-muted-foreground">
+                        {description}
+                      </li>
+                    ))}
+                  </ul>
                   </AccordionContent>
                 </AccordionItem>
               ))}

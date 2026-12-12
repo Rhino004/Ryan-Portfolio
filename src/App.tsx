@@ -27,8 +27,8 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/work" element={<Work />} />
           <Route path="*" element={<NotFound />} />
-          <Route path="/SQA" element={<SQA />} />
-          <Route path="/Burlington" element={<Burlington />} />
+          <Route path="/work/SQA" element={<SQA />} />
+          <Route path="/work/Burlington" element={<Burlington />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

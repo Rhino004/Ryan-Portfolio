@@ -17,14 +17,14 @@ const work = [
     title: "QA Engineer (SQaaS)",
     date: "February 2026 - Present",
     description: "Partnered with clients including Cinedigm and Arvest Bank, executing rigorous manual testing  across streaming devices, smart screens, core banking platforms, and client applications while working under embedded senior engineering leadership.",
-    page: "/SQA"
+    page: "/work/SQA"
   },
   {
     name: "Burlington",
     title: "Lost and Found",
     date: "April 2021 - April 2022",
     description: " Monitored sales floor activity to proactively identify and deter theft, loss, and shrinkage, directly contributing to inventory asset protection and store profitability.",
-    page: "/Burlington"
+    page: "/work/Burlington"
   }
 ];
 
