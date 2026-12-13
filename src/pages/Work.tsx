@@ -17,14 +17,14 @@ const work = [
     title: "QA Engineer (SQaaS)",
     date: "February 2026 - Present",
     description: "Partnered with clients including Cinedigm and Arvest Bank, executing rigorous manual testing  across streaming devices, smart screens, core banking platforms, and client applications while working under embedded senior engineering leadership.",
-    page: "/SQA"
+    page: "/work/SQA"
   },
   {
     name: "Burlington",
     title: "Lost and Found",
     date: "April 2021 - April 2022",
     description: " Monitored sales floor activity to proactively identify and deter theft, loss, and shrinkage, directly contributing to inventory asset protection and store profitability.",
-    page: "/Burlington"
+    page: "/work/Burlington"
   }
 ];
 
@@ -36,15 +36,14 @@ const Work = () => {
         <div className="container mx-auto max-w-5xl">
           {/* Header */}
           <div className="mb-12 text-center opacity-0 animate-fade-in">
-            <p className="font-mono text-sm text-primary">{"My Work"}</p>
             <h1 className="mt-2 text-4xl font-bold md:text-5xl">Work Experience </h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Information about my history
+              Information about my work history
             </p>
           </div>
 
           {/* works Table */}
-          <div className="card-gradient rounded-xl border border-border opacity-0 animate-fade-in overflow-hidden" style={{ animationDelay: "0.2s" }}>
+          <div className="card-gradient rounded-xl border border-border p-6 opacity-0 animate-fade-in md:p-8"  style={{ animationDelay: "0.2s" }}>
             <Table>
               <TableHeader>
                 <TableRow className="border-border hover:bg-transparent">
@@ -57,10 +56,10 @@ const Work = () => {
                   <TableHead className="text-primary font-semibold">
                     <div className="flex items-center gap-2">
                       <IdCard className="h-4 w-4" />
-                      Title
+                      Position
                     </div>
                   </TableHead>
-                  <TableHead className="text-primary font-semibold">
+                  <TableHead className="hidden md:table-cell text-primary font-semibold">
                     <div className="flex items-center gap-2">
                       <CalendarDays className="h-4 w-4"/>
                       Date
@@ -86,7 +85,7 @@ const Work = () => {
                         {work.title}
                       </div>
                     </TableCell>
-                    <TableCell className="text-muted-foreground">
+                    <TableCell className="hidden md:table-cell text-muted-foreground">
                       {work.date}
                     </TableCell>
                     <TableCell className="hidden md:table-cell text-muted-foreground">
