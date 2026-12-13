@@ -17,14 +17,14 @@ const work = [
     title: "QA Engineer (SQaaS)",
     date: "February 2026 - Present",
     description: "Partnered with clients including Cinedigm and Arvest Bank, executing rigorous manual testing  across streaming devices, smart screens, core banking platforms, and client applications while working under embedded senior engineering leadership.",
-    page: "/work/SQA"
+    page: "/SQA"
   },
   {
     name: "Burlington",
     title: "Lost and Found",
     date: "April 2021 - April 2022",
     description: " Monitored sales floor activity to proactively identify and deter theft, loss, and shrinkage, directly contributing to inventory asset protection and store profitability.",
-    page: "/work/Burlington"
+    page: "/Burlington"
   }
 ];
 
@@ -66,7 +66,7 @@ const Work = () => {
                       Date
                     </div>
                     </TableHead>
-                  <TableHead className="text-primary font-semibold">Description</TableHead>
+                  <TableHead className="hidden md:table-cell text-primary font-semibold">Description</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -89,7 +89,7 @@ const Work = () => {
                     <TableCell className="text-muted-foreground">
                       {work.date}
                     </TableCell>
-                    <TableCell className="text-muted-foreground">
+                    <TableCell className="hidden md:table-cell text-muted-foreground">
                       {work.description}
                     </TableCell>
                   </TableRow>
