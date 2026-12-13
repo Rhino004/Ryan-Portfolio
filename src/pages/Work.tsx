@@ -53,13 +53,13 @@ const Work = () => {
                       Company
                     </div>
                   </TableHead>
-                  <TableHead className="text-primary font-semibold">
+                  <TableHead className="hidden md:table-cell text-primary font-semibold">
                     <div className="flex items-center gap-2">
                       <IdCard className="h-4 w-4" />
                       Position
                     </div>
                   </TableHead>
-                  <TableHead className="hidden md:table-cell text-primary font-semibold">
+                  <TableHead className=" text-primary font-semibold">
                     <div className="flex items-center gap-2">
                       <CalendarDays className="h-4 w-4"/>
                       Date
@@ -80,12 +80,12 @@ const Work = () => {
                         {work.name}
                       </div>
                     </TableCell>
-                    <TableCell className="font-mono font-medium">
+                    <TableCell className="hidden md:table-cell font-mono font-medium">
                       <div className="flex items-center gap-2">
                         {work.title}
                       </div>
                     </TableCell>
-                    <TableCell className="hidden md:table-cell text-muted-foreground">
+                    <TableCell className=" text-muted-foreground">
                       {work.date}
                     </TableCell>
                     <TableCell className="hidden md:table-cell text-muted-foreground">
