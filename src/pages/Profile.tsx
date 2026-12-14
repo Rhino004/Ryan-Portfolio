@@ -6,10 +6,7 @@ import csulbLogo from "@/assets/csulb-logo.jpg";
 const languages = [
   { name: "Python", rating: 4 },
   { name: "C++", rating: 4 },
-  { name: "C", rating: 3 },
-  { name: "CSS", rating: 3 },
-  { name: "HTML", rating: 2 },
-  { name: "JavaScript", rating: 2 },
+  { name: "JavaScript", rating: 3 },
   
 ];
 

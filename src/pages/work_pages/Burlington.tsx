@@ -1,4 +1,4 @@
-import { GraduationCap, Calendar } from "lucide-react";
+import { IdCard, Calendar } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import StarRating from "@/components/StarRating";
 import burlington from "@/assets/Burlington.png"
@@ -33,7 +33,7 @@ const Burlington = () => {
               {/* Education Info */}
               <div className="flex-1 text-center md:text-left">
                 <div className="flex items-center justify-center gap-2 md:justify-start">
-                  <GraduationCap className="h-5 w-5 text-primary" />
+                  <IdCard className="h-5 w-5 text-primary" />
                   <h2 className="text-xl font-semibold">Burlington</h2>
                 </div>
                 

@@ -7,9 +7,8 @@ const Navigation = () => {
   const navItems = [
     { path: "/", label: "Home", icon: Home },
     { path: "/profile", label: "Profile", icon: User },
+    { path: "/work", label: "Work", icon: Briefcase },
     { path: "/projects", label: "Projects", icon: FolderOpen },
-    { path: "/contact", label: "Contact", icon: Mail },
-    { path: "/work", label: "Work", icon: Briefcase }
   ];
 
   return (

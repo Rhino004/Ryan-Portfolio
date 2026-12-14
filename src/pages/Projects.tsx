@@ -23,10 +23,6 @@ const projects = [
     description: "A face detection application using OpenCV and Python.",
   },
   {
-    name: "A Database that holds project information",
-    description: "A database system designed to store and manage project-related data efficiently with the use of SQL.",
-  },
-  {
     name: "War card game",
     description: "A simple implementation of the classic War card game using C++ and object-oriented programming principles.",
   },
