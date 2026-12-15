@@ -2,6 +2,7 @@ import { IdCard, Calendar } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import StarRating from "@/components/StarRating";
 import SQALogo from "@/assets/SQA.png";
+import { businessPartners } from "@/data/businessPartners.js";
 import {
   Accordion,
   AccordionContent,
@@ -9,21 +10,6 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const company = [
-  { name: "Arvest Bank", description: [
-    "Collaborate with QA leads and project teams to perform quality assurance testing for enterprise applications." ,
-    "Perform testing using IBM i Access (AS400), BrowserStack, and automation tools to validate application functionality across different platforms.",
-    "Worked with bank software and tools: BrowserStack, Collibra, Confluent Cloud, IBM AS400/CBS DB, and JIRA Agile Software."]
-  },
-  { name: "Cinedigm", description:[ 
-    "Led QA testing efforts for Cinedigm, testing multiple streaming applications to verify functionality and performance.", 
-    "Utilize mitmproxy and Wireshark to capture, inspect, and analyze network traffic and application communications."] 
-  },
-  { name: "KBL", description: [
-    "Led manuel testing for the KBL website.",
-    "Created automation for regression testing priotizing criticle test cases"
-  ] },
-];
 
 const SQA = () => {
   return (
@@ -76,7 +62,7 @@ const SQA = () => {
             </div>
             
             <Accordion type="single" collapsible className="w-full">
-              {company.map((partner, index) => (
+              {businessPartners.map((partner, index) => (
                 <AccordionItem key={partner.name} value={partner.name}>
                   <AccordionTrigger>
                     {partner.name}
